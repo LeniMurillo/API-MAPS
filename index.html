@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Distancias</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Calculadora de Distancias</h1>
+
+        <div class="input-group">
+            <label for="origen">Ciudad de origen:</label>
+            <input type="text" id="origen" placeholder="Ej: Bogotá">
+        </div>
+
+        <div class="input-group">
+            <label for="destinos">Destinos (separados por coma):</label>
+            <input type="text" id="destinos" placeholder="Ej: Medellín, Cali, Barranquilla">
+        </div>
+
+        <button id="calcular">Calcular Distancias</button>
+
+        <div id="resultados"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
